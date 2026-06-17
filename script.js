@@ -7,7 +7,7 @@ movies[3] = "bhairava"
 
 const arr = [1,"bigil",true,2.5]
 
-console.log(movies[3])
+console.log(movies[3])h
 console.log(str)
 console.log(first)
 
@@ -30,3 +30,5 @@ input.addEventListener("input",()=>{
 const newvar = document.createElement("p")
 newvar.textContent = "Pudhu padam";
 document.body.appendChild(newvar)
+newvar.remove()
+
